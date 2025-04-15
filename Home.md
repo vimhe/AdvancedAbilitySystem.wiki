@@ -49,6 +49,17 @@ Open Role Blueprint, Set behavior Tree, set aicontroller
 
 ![image](https://github.com/user-attachments/assets/05688487-b98a-4670-b778-296a766a591a)
 
+# How to release ability for BP_Player 
+
+The difference from the above steps is that the enemy automatically releases skills through the behavior tree
+
+The player releases ability by pressing buttons
+
+Input Action Bind Skill Key
+
+![image](https://github.com/user-attachments/assets/7cb60fa6-36f6-4906-8fce-c9f97035f321)
+
+
 # Blueprint Description
 
 * Assets: Character/Enemy Skelemesh,Animation,Material
